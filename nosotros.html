@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sobre Nosotros | HotelLux Moniquirá</title>
+  <meta name="description" content="Conoce la historia, misión y equipo de HotelLux en Moniquirá. Pasión por la hospitalidad en Boyacá." />
+  <meta name="keywords" content="hotel historia Moniquirá, equipo hotel, HotelLux nosotros" />
+  <link rel="stylesheet" href="style.css" />
+  <style>main{padding-top:var(--header-height,70px)}</style>
+  <script>window.addEventListener('load', ()=>{const h=document.querySelector('header'); if(h) document.documentElement.style.setProperty('--header-height', h.offsetHeight+'px');});</script>
+</head>
+<body>
+  <header class="header">
+    <div class="container header-container">
+      <div class="logo">Hotel<span>Lux</span></div>
+      <nav class="nav" id="nav-menu">
+        <a href="index.html">Inicio</a>
+        <a href="habitaciones.html">Habitaciones</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="nosotros.html" class="active">Nosotros</a>
+        <a href="ubicacion.html">Ubicación</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+      <button class="btn-reserva" onclick="location.href='contacto.html#contact-form'">Reservar</button>
+      <button id="menu-toggle" class="menu-toggle">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-habitaciones">
+      <div class="overlay"></div>
+      <img src="img/nosotros-hero.jpg" alt="Sobre HotelLux">
+      <div class="hero-text"><h1>Sobre HotelLux</h1><p>Hospitalidad, tradición y diseño en Moniquirá.</p></div>
+    </section>
+
+    <section class="about-section">
+      <div class="container">
+        <h2 class="section-title">Nuestra Historia</h2>
+        <div class="about-grid">
+          <div class="about-text"><p>Fundado con la visión de ofrecer una experiencia de calidad, HotelLux combina servicio local y diseño contemporáneo.</p><p>Hoy recibimos viajeros de todo el país con una propuesta céntrica y acogedora.</p></div>
+          <div class="about-media"><img src="img/hotel-interior.jpg" alt="Interior HotelLux"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="mission-section">
+      <div class="container">
+        <h2 class="section-title">Misión, Visión y Valores</h2>
+        <div class="grid-beneficios">
+          <div class="beneficio"><h4>Misión</h4><p>Ofrecer experiencias memorables con servicio humano.</p></div>
+          <div class="beneficio"><h4>Visión</h4><p>Ser referente regional de hospitalidad.</p></div>
+          <div class="beneficio"><h4>Valores</h4><p>Calidez, sostenibilidad y calidad.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="team-section">
+      <div class="container">
+        <h2 class="section-title">Nuestro Equipo</h2>
+        <div class="grid-habitaciones">
+          <article class="habitacion-card"><div class="img-container"><img src="img/team1.jpg" alt="Gerente HotelLux"></div><div class="info"><h3>María Pérez</h3><p class="role">Gerente General</p></div></article>
+          <article class="habitacion-card"><div class="img-container"><img src="img/team2.jpg" alt="Chef HotelLux"></div><div class="info"><h3>Carlos Gómez</h3><p class="role">Chef Ejecutivo</p></div></article>
+          <article class="habitacion-card"><div class="img-container"><img src="img/team3.jpg" alt="Recepción HotelLux"></div><div class="info"><h3>Laura Ruiz</h3><p class="role">Jefa de Recepción</p></div></article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-top">
+      <div class="footer-col"><h3 class="footer-logo">Hotel<span>Lux</span></h3><p>Hospedaje en Moniquirá.</p></div>
+      <div class="footer-col"><h4>Enlaces</h4><ul><li><a href="habitaciones.html">Habitaciones</a></li><li><a href="servicios.html">Servicios</a></li><li><a href="contacto.html">Contacto</a></li></ul></div>
+      <div class="footer-col"><h4>Contacto</h4><p><a href="tel:+57123456789">+57 123 456 789</a></p></div>
+    </div>
+    <div class="footer-bottom"><p>&copy; 2025 HotelLux. Todos los derechos reservados.</p></div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

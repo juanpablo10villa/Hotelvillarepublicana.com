@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>HotelLux Moniquirá | Hospedaje y Turismo en Boyacá</title>
+  <meta name="description" content="HotelLux en Moniquirá, Boyacá. Habitaciones elegantes, desayuno incluido, spa y ubicación ideal para explorar la Ciudad Dulce de Colombia." />
+  <meta name="keywords" content="hotel Moniquirá, alojamiento Boyacá, hotel con desayuno, HotelLux" />
+  <link rel="stylesheet" href="style.css" />
+  <meta property="og:title" content="HotelLux Moniquirá — Hospedaje en Boyacá" />
+  <meta property="og:description" content="Habitaciones elegantes, servicios premium y atención personalizada en Moniquirá." />
+  <meta property="og:image" content="https://tusitio.com/img/og-index.jpg" />
+  <meta property="og:type" content="website" />
+  <!-- Header-height CSS fallback + main padding-top using CSS var -->
+  <style>main{padding-top:var(--header-height,70px);}</style>
+  <script>
+    // Ajusta --header-height para compensar header fijo (ejecuta rápido antes de render)
+    window.addEventListener('load', ()=> {
+      const h = document.querySelector('header');
+      if(h) document.documentElement.style.setProperty('--header-height', h.offsetHeight + 'px');
+    });
+    window.addEventListener('resize', ()=> {
+      const h = document.querySelector('header');
+      if(h) document.documentElement.style.setProperty('--header-height', h.offsetHeight + 'px');
+    });
+  </script>
+  <!-- JSON-LD LocalBusiness (sitio principal) -->
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Hotel",
+    "name":"HotelLux",
+    "image":["https://tusitio.com/img/og-index.jpg"],
+    "telephone":"+57 123 456 789",
+    "email":"contacto@hotellux.com",
+    "address":{
+      "@type":"PostalAddress",
+      "streetAddress":"Calle 123",
+      "addressLocality":"Moniquirá",
+      "addressRegion":"Boyacá",
+      "addressCountry":"CO"
+    },
+    "url":"https://tusitio.com/index.html"
+  }
+  </script>
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container header-container">
+      <div class="logo">Hotel<span>VillaRepublicana</span></div>
+      <nav class="nav" id="nav-menu" aria-label="Navegación principal">
+        <a href="index.html" class="active">Inicio</a>
+        <a href="habitaciones.html">Habitaciones</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="ubicacion.html">Ubicación</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+      <button class="btn-reserva" onclick="location.href='contacto.html#contact-form'">Reservar</button>
+      <button id="menu-toggle" class="menu-toggle" aria-label="Abrir menú">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO: video -->
+    <section class="hero">
+      <video autoplay muted loop playsinline>
+        <source src="VIDEO/Video promocional para hotel.mp4" type="video/mp4">
+        Tu navegador no soporta video.
+      </video>
+      <div class="hero-content fade-in">
+        <h1>— Hotel Villa Republicana —Paz y encanto en Moniquirá</h1>
+        <p>Disfruta del descanso mas dulce de Colombia, gastronomia y muchas mas experiencias locales.</p>
+        <a href="habitaciones.html" class="btn-primary">Ver Habitaciones</a>
+      </div>
+    </section>
+
+    <!-- Breve intro -->
+    <section class="about-section fade-in">
+      <div class="container">
+        <h2 class="section-title">Bienvenido a Hotel Villa Republicana</h2>
+        <p class="section-subtitle">Ubicados en Moniquirá, la Ciudad Dulce de Colombia. Hospedaje pensado para el descanso y el disfrute.</p>
+      </div>
+    </section>
+
+    <!-- Pequeñas secciones con enlaces -->
+    <section class="cards container fade-in" style="margin-bottom:2rem;">
+      <div class="card">
+        <img src="IMAGENES/habitacion doble.jpg" alt="Habitaciones HotelVillaRepublicana">
+        <div class="content">
+          <h3>Habitaciones</h3>
+          <p>Sencilla, Doble,Familiar y Premium con servicios exclusivos.</p>
+          <a href="habitaciones.html" class="btn-primary">Ver más</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="IMAGENES/Servicios.jpg" alt="Servicios HotelLux">
+        <div class="content">
+          <h3>Servicios</h3>
+          <p>actividades para viajeros.</p>
+          <a href="servicios.html" class="btn-primary">Explorar</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="IMAGENES/mapa.jpg" alt="Moniquirá turismo">
+        <div class="content">
+          <h3>Ubicación</h3>
+          <p>Descubre Moniquirá: bocadillo, cascadas y más.</p>
+          <a href="ubicacion.html" class="btn-primary">Guía</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA final -->
+    <section class="cta-reserva fade-in">
+      <div class="container">
+        <h2>Reserva tu estadía</h2>
+        <p>Contacta y asegura tu habitación hoy mismo.</p>
+        <a href="contacto.html#contact-form" class="btn-primary">Contacto y Reservas</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-top">
+      <div class="footer-col">
+        <h3 class="footer-logo">Hotel<span>Lux</span></h3>
+        <p>Un refugio de lujo y confort en Moniquirá, Boyacá.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Enlaces</h4>
+        <ul>
+          <li><a href="habitaciones.html">Habitaciones</a></li>
+          <li><a href="servicios.html">Servicios</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="ubicacion.html">Ubicación</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contacto</h4>
+        <p>📞 <a href="tel:+57123456789">+57 123 456 789</a></p>
+        <p>✉ <a href="mailto:contacto@hotellux.com">contacto@hotellux.com</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 HotelLux. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Servicios y Experiencias | HotelLux Moniquirá</title>
+  <meta name="description" content="Spa, restaurante gourmet, piscina climatizada y gimnasio. Descubre los servicios premium de HotelLux en Moniquirá." />
+  <meta name="keywords" content="spa Moniquirá, restaurante Moniquirá, piscina hotel" />
+  <link rel="stylesheet" href="style.css" />
+  <style>main{padding-top:var(--header-height,70px)}</style>
+  <script>window.addEventListener('load', ()=>{const h=document.querySelector('header'); if(h) document.documentElement.style.setProperty('--header-height', h.offsetHeight+'px');});</script>
+</head>
+<body>
+  <header class="header">
+    <div class="container header-container">
+      <div class="logo">Hotel<span>Lux</span></div>
+      <nav class="nav" id="nav-menu">
+        <a href="index.html">Inicio</a>
+        <a href="habitaciones.html">Habitaciones</a>
+        <a href="servicios.html" class="active">Servicios</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="ubicacion.html">Ubicación</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+      <button class="btn-reserva" onclick="location.href='contacto.html#contact-form'">Reservar</button>
+      <button id="menu-toggle" class="menu-toggle">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-servicios">
+      <div class="overlay"></div>
+      <img src="img/servicios-hero.jpg" alt="Servicios HotelLux">
+      <div class="hero-text">
+        <h1>Servicios Exclusivos</h1>
+        <p>Experiencias premium para tu bienestar.</p>
+      </div>
+    </section>
+
+    <section class="servicios">
+      <div class="container">
+        <h2 class="section-title">Lo mejor para tu estadía</h2>
+        <div class="grid-servicios">
+          <article class="servicio-card"><img src="img/spa.jpg" alt="Spa HotelLux"><div class="info"><h3>Spa de lujo</h3><p>Masajes y tratamientos con productos locales.</p></div></article>
+          <article class="servicio-card"><img src="img/restaurante.jpg" alt="Restaurante HotelLux"><div class="info"><h3>Restaurante Gourmet</h3><p>Menú de autor con ingredientes regionales.</p></div></article>
+          <article class="servicio-card"><img src="img/piscina.jpg" alt="Piscina HotelLux"><div class="info"><h3>Piscina climatizada</h3><p>Relájate con vista panorámica.</p></div></article>
+          <article class="servicio-card"><img src="img/gym.jpg" alt="Gimnasio HotelLux"><div class="info"><h3>Gimnasio</h3><p>Equipos modernos y planes personalizados.</p></div></article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-top">
+      <div class="footer-col"><h3 class="footer-logo">Hotel<span>Lux</span></h3><p>Servicios premium.</p></div>
+      <div class="footer-col"><h4>Enlaces</h4><ul><li><a href="habitaciones.html">Habitaciones</a></li><li><a href="contacto.html">Contacto</a></li></ul></div>
+      <div class="footer-col"><h4>Contacto</h4><p><a href="tel:+57123456789">+57 123 456 789</a></p></div>
+    </div>
+    <div class="footer-bottom"><p>&copy; 2025 HotelLux. Todos los derechos reservados.</p></div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

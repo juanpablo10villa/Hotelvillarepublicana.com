@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contacto y Reservas | HotelLux Moniquirá</title>
+  <meta name="description" content="Contacta a HotelLux en Moniquirá, Boyacá. Haz tu reserva, solicita información y conoce nuestra ubicación. Atención personalizada todos los días." />
+  <meta name="keywords" content="contacto hotel Moniquirá, reservas HotelLux, hotel Boyacá contacto" />
+  <link rel="stylesheet" href="style.css" />
+  <style>main{padding-top:var(--header-height,70px)}</style>
+  <script>window.addEventListener('load', ()=>{const h=document.querySelector('header'); if(h) document.documentElement.style.setProperty('--header-height', h.offsetHeight+'px');});</script>
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"ContactPoint",
+    "telephone":"+57 123 456 789",
+    "contactType":"reservations",
+    "email":"contacto@hotellux.com",
+    "areaServed":"CO"
+  }
+  </script>
+</head>
+<body>
+  <header class="header">
+    <div class="container header-container">
+      <div class="logo">Hotel<span>Lux</span></div>
+      <nav class="nav" id="nav-menu">
+        <a href="index.html">Inicio</a>
+        <a href="habitaciones.html">Habitaciones</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="ubicacion.html">Ubicación</a>
+        <a href="contacto.html" class="active">Contacto</a>
+      </nav>
+      <button class="btn-reserva" onclick="location.href='#contact-form'">Reservar</button>
+      <button id="menu-toggle" class="menu-toggle">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-habitaciones">
+      <div class="overlay"></div>
+      <img src="img/contacto-hero.jpg" alt="Contacto HotelLux">
+      <div class="hero-text"><h1>Contacto y Reservas</h1><p>Estamos listos para atenderte.</p></div>
+    </section>
+
+    <section class="about-section">
+      <div class="container about-grid">
+        <div>
+          <h2>Formulario de contacto</h2>
+          <form id="contact-form" class="contact-form" action="#" method="post" aria-label="Formulario de contacto">
+            <label for="nombre">Nombre</label>
+            <input id="nombre" name="nombre" type="text" required>
+
+            <label for="email">Correo electrónico</label>
+            <input id="email" name="email" type="email" required>
+
+            <label for="telefono">Teléfono</label>
+            <input id="telefono" name="telefono" type="tel">
+
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+
+            <button type="submit" class="btn-primary">Enviar</button>
+          </form>
+        </div>
+
+        <div>
+          <h2>Información</h2>
+          <p><strong>Dirección:</strong> Calle 123, Moniquirá, Boyacá, Colombia</p>
+          <p><strong>Teléfono:</strong> <a href="tel:+57123456789">+57 123 456 789</a></p>
+          <p><strong>Email:</strong> <a href="mailto:contacto@hotellux.com">contacto@hotellux.com</a></p>
+          <p>Visita nuestra <a href="ubicacion.html">guía de Moniquirá</a> para planificar tu viaje.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="hotel-map-section">
+      <div class="container">
+        <h2 class="section-title">Mapa</h2>
+        <div class="map-container"><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d671.6557033247353!2d-73.57300531787347!3d5.87949933389938!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e41e6c64623dd6d%3A0xe70c640498411545!2sMoniquir%C3%A1!5e0!3m2!1ses!2sco!4v1754023692348!5m2!1ses!2sco" allowfullscreen="" loading="lazy"></iframe></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-top">
+      <div class="footer-col"><h3 class="footer-logo">Hotel<span>Lux</span></h3><p>Hospedaje en Moniquirá.</p></div>
+      <div class="footer-col"><h4>Enlaces</h4><ul><li><a href="habitaciones.html">Habitaciones</a></li><li><a href="ubicacion.html">Ubicación</a></li></ul></div>
+      <div class="footer-col"><h4>Contacto</h4><p><a href="tel:+57123456789">+57 123 456 789</a></p></div>
+    </div>
+    <div class="footer-bottom"><p>&copy; 2025 HotelLux. Todos los derechos reservados.</p></div>
+  </footer>
+
+  <script>
+    // small client-side enhancement: send form data via fetch (basic, no external services)
+    document.addEventListener('DOMContentLoaded', ()=>{
+      const form = document.getElementById('contact-form');
+      if(!form) return;
+      form.addEventListener('submit', (e)=>{
+        e.preventDefault();
+        // Aquí puedes conectar a EmailJS, tu backend o Google Forms. Por ahora se simulA:
+        alert('Gracias — hemos recibido tu mensaje. Nos pondremos en contacto pronto.');
+        form.reset();
+      });
+    });
+  </script>
+
+  <script src="main.js"></script>
+</body>
+</html>

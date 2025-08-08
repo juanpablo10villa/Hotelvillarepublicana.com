@@ -1,0 +1,637 @@
+/* ================================
+   VARIABLES DE COLOR Y TIPOGRAFÍA
+=================================== */
+:root {
+  --color-primario: #330b0b; /* Azul marino */
+  --color-secundario: #d4af37; /* Dorado */
+  --color-blanco: #ffffff;
+  --color-gris: #f8f9fa;
+  --color-texto: #333333;
+
+  --fuente-titulo: 'Playfair Display', serif;
+  --fuente-texto: 'Poppins', sans-serif;
+}
+
+/* ================================
+   RESETEO BÁSICO
+=================================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: var(--fuente-texto);
+  color: var(--color-texto);
+  background: var(--color-blanco);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+img {
+  width: 100%;
+  display: block;
+  border-radius: 8px;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* ================================
+   HEADER
+=================================== */
+.header {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(6px);
+  position: fixed;
+  width: 100%;
+  z-index: 1000;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 0;
+}
+.logo {
+  font-family: var(--fuente-titulo);
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: var(--color-primario);
+}
+.logo span {
+  color: var(--color-secundario);
+}
+.nav {
+  display: flex;
+  gap: 1.5rem;
+}
+.nav a {
+  font-weight: 500;
+  transition: color 0.3s;
+}
+.nav a:hover {
+  color: var(--color-secundario);
+}
+.btn-reserva {
+  background: var(--color-secundario);
+  color: var(--color-blanco);
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.3s;
+}
+.btn-reserva:hover {
+  background: #b8962e;
+}
+.menu-toggle {
+  display: none;
+  cursor: pointer;
+  font-size: 1.5rem;
+}
+
+/* ================================
+   HERO
+=================================== */
+/* HERO CON VIDEO */
+.hero {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.hero video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -2;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(11, 26, 51, 0.5); /* Azul marino semi-transparente */
+  z-index: -1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  color: var(--color-blanco);
+  text-align: center;
+  top: 50%;
+  transform: translateY(-50%);
+  max-width: 700px;
+  margin: auto;
+  padding: 0 1rem;
+  animation: fadeInUp 1.2s ease forwards;
+}
+
+.hero-content h1 {
+  font-family: var(--fuente-titulo);
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+}
+
+@media(max-width: 768px) {
+  .hero-content h1 {
+    font-size: 2.2rem;
+  }
+  .hero-content p {
+    font-size: 1rem;
+  }
+}
+
+/* ================================
+   SECCIONES GENERALES
+=================================== */
+.section-title {
+  text-align: center;
+  font-family: var(--fuente-titulo);
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  color: var(--color-primario);
+}
+section {
+  padding: 4rem 0;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+.card {
+  background: var(--color-gris);
+  padding: 1rem;
+  border-radius: 8px;
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* ================================
+   SERVICIOS
+=================================== */
+.service-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  text-align: center;
+}
+.service-item {
+  background: var(--color-gris);
+  padding: 1rem;
+  border-radius: 8px;
+  font-weight: 500;
+}
+
+/* ================================
+   NOSOTROS
+=================================== */
+.about-container {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.about-text {
+  flex: 1;
+}
+
+/* ================================
+   UBICACIÓN
+=================================== */
+.map-container iframe {
+  width: 100%;
+  height: 300px;
+  border: none;
+  border-radius: 8px;
+}
+
+/* ================================
+   CONTACTO
+=================================== */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 500px;
+  margin: auto;
+}
+.contact-form input,
+.contact-form textarea {
+  padding: 0.75rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+.contact-form button {
+  background: var(--color-secundario);
+  color: var(--color-blanco);
+  padding: 0.75rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.contact-form button:hover {
+  background: #b8962e;
+}
+
+/* ================================
+   FOOTER
+=================================== */
+.footer {
+  background: var(--color-primario);
+  color: var(--color-blanco);
+  text-align: center;
+  padding: 1rem;
+}
+
+/* ================================
+   ANIMACIONES
+=================================== */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.fade-in {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+.fade-in.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ================================
+   RESPONSIVE
+=================================== */
+@media(max-width: 768px) {
+  .nav {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    background: var(--color-blanco);
+    top: 70px;
+    right: 20px;
+    padding: 1rem;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  }
+  .nav.show {
+    display: flex;
+  }
+  .menu-toggle {
+    display: block;
+  }
+}
+
+/* Transiciones de texto */
+h1, h2, h3, p, a, button {
+  transition: all 0.4s ease;
+}
+
+h1:hover, h2:hover, h3:hover {
+  letter-spacing: 1px;
+  color: var(--color-secundario);
+}
+
+a:hover {
+  color: var(--color-secundario);
+  text-shadow: 0 0 5px rgba(212, 175, 55, 0.5);
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* FOOTER PROFESIONAL */
+.footer {
+  background: var(--color-primario);
+  color: var(--color-blanco);
+  padding-top: 3rem;
+  margin-top: 4rem;
+  min-height: 200px; /* asegura que sea visible */
+}
+
+.footer-top {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+
+.footer-logo {
+  font-family: var(--fuente-titulo);
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+.footer-logo span {
+  color: var(--color-secundario);
+}
+
+.footer-col h4 {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  color: var(--color-secundario);
+}
+
+.footer-col ul {
+  list-style: none;
+}
+.footer-col ul li {
+  margin-bottom: 0.5rem;
+}
+.footer-col ul li a {
+  color: var(--color-blanco);
+  transition: color 0.3s;
+}
+.footer-col ul li a:hover {
+  color: var(--color-secundario);
+}
+
+.footer-social a {
+  display: inline-block;
+  margin-right: 0.5rem;
+}
+.footer-social img {
+  width: 24px;
+  height: 24px;
+  filter: brightness(0) invert(1);
+  transition: filter 0.3s;
+}
+.footer-social img:hover {
+  filter: brightness(0) invert(0.8) sepia(1) hue-rotate(30deg);
+}
+
+.footer-bottom {
+  text-align: center;
+  padding: 1rem 0;
+  font-size: 0.9rem;
+  background: rgba(0,0,0,0.1);
+}
+
+
+
+/* HERO HABITACIONES */
+.hero-habitaciones {
+  position: relative;
+  height: 60vh;
+  overflow: hidden;
+}
+.hero-habitaciones img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.hero-habitaciones .overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(11, 26, 51, 0.5);
+}
+.hero-habitaciones .hero-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  text-align: center;
+}
+.hero-habitaciones h1 {
+  font-family: var(--fuente-titulo);
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+}
+.hero-habitaciones p {
+  font-size: 1.2rem;
+}
+
+/* GRID HABITACIONES */
+.grid-habitaciones {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2rem;
+  margin-top: 3rem;
+}
+.habitacion-card {
+  background: rgba(255,255,255,0.05);
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.habitacion-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+.habitacion-card .img-container {
+  overflow: hidden;
+}
+.habitacion-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+.habitacion-card:hover img {
+  transform: scale(1.05);
+}
+.habitacion-card .info {
+  padding: 1.5rem;
+  text-align: center;
+}
+.habitacion-card h3 {
+  color: var(--color-secundario);
+  margin-bottom: 0.5rem;
+}
+.habitacion-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1rem;
+}
+.habitacion-card ul li {
+  font-size: 0.9rem;
+  color: rgba(129, 129, 129, 0.8);
+}
+.habitacion-card .precio {
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+.habitacion-card .precio span {
+  color: var(--color-secundario);
+  font-weight: bold;
+}
+
+
+
+/* HERO SERVICIOS */
+.hero-servicios {
+  position: relative;
+  height: 60vh;
+  overflow: hidden;
+}
+.hero-servicios img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.hero-servicios .overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(11, 26, 51, 0.5);
+}
+.hero-servicios .hero-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  text-align: center;
+}
+.hero-servicios h1 {
+  font-family: var(--fuente-titulo);
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+}
+.hero-servicios p {
+  font-size: 1.2rem;
+}
+
+/* GRID SERVICIOS */
+.grid-servicios {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  margin-top: 3rem;
+}
+.servicio-card {
+  background: rgba(255,255,255,0.05);
+  border-radius: 10px;
+  overflow: hidden;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.servicio-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+.servicio-card h3 {
+  color: var(--color-secundario);
+  margin: 1rem 0 0.5rem;
+}
+.servicio-card p {
+  padding: 0 1rem 1.5rem;
+}
+.servicio-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+/* BENEFICIOS */
+.beneficios {
+  padding: 3rem 0;
+  background: rgba(255,255,255,0.02);
+}
+.beneficios h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+.grid-beneficios {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+.beneficio {
+  background: rgba(255,255,255,0.05);
+  border-radius: 10px;
+  padding: 1.5rem;
+  text-align: center;
+}
+
+/* CTA RESERVA */
+.cta-reserva {
+  position: relative;
+  height: 40vh;
+  overflow: hidden;
+}
+.cta-reserva img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.cta-reserva .overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(11, 26, 51, 0.5);
+}
+.cta-reserva .cta-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  text-align: center;
+}
+.cta-reserva h2 {
+  margin-bottom: 1rem;
+}
+
+
+
+
+/* Eliminar espacio superior indeseado */
+body, html {
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  margin: 0;
+  padding: 0;
+  top: 0;
+}
+
+/* Compensar header fijo */
+main {
+  padding-top: 70px; /* ajusta según la altura real del header */
+}
+
+/* Quitar margen automático de títulos principales dentro de secciones hero */
+.hero-habitaciones h1 {
+  margin-top: 0;
+}
+
+

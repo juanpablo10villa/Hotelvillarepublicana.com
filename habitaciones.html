@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Habitaciones | HotelLux Moniquirá Boyacá</title>
+  <meta name="description" content="Descubre nuestras habitaciones en HotelLux Moniquirá: Deluxe, Suite y Premium. Comodidad, vistas y servicios para una estadía inolvidable." />
+  <meta name="keywords" content="habitaciones Moniquirá, suites Moniquirá, hotel Boyacá habitaciones" />
+  <link rel="stylesheet" href="style.css" />
+  <meta property="og:title" content="Habitaciones - HotelLux" />
+  <meta property="og:description" content="Habitaciones con estilo y servicios premium en Moniquirá." />
+  <script>/* header-height fix */window.addEventListener('load', ()=>{const h=document.querySelector('header'); if(h) document.documentElement.style.setProperty('--header-height', h.offsetHeight+'px');});window.addEventListener('resize', ()=>{const h=document.querySelector('header'); if(h) document.documentElement.style.setProperty('--header-height', h.offsetHeight+'px');});</script>
+  <style>main{padding-top:var(--header-height,70px)}</style>
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Hotel",
+    "name":"HotelLux",
+    "url":"https://tusitio.com/habitaciones.html",
+    "telephone":"+57 123 456 789"
+  }
+  </script>
+</head>
+<body>
+  <header class="header">
+    <div class="container header-container">
+      <div class="logo">Hotel<span>Lux</span></div>
+      <nav class="nav" id="nav-menu">
+        <a href="index.html">Inicio</a>
+        <a href="habitaciones.html" class="active">Habitaciones</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="ubicacion.html">Ubicación</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+      <button class="btn-reserva" onclick="location.href='contacto.html#contact-form'">Reservar</button>
+      <button id="menu-toggle" class="menu-toggle">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-habitaciones">
+      <div class="overlay"></div>
+      <img src="IMAGENES/habitacion 02.jpg" alt="Habitaciones HotelLux">
+      <div class="hero-text">
+        <h1>Nuestras Habitaciones</h1>
+        <p>Confort y diseño para cada tipo de viajero.</p>
+      </div>
+    </section>
+
+    <section class="habitaciones">
+      <div class="container">
+        <h2 class="section-title">Tipos de habitación</h2>
+        <p class="section-subtitle">Elige la que más se adapte a tu plan.</p>
+
+        <div class="grid-habitaciones">
+          <!-- Deluxe -->
+          <article class="habitacion-card">
+            <div class="img-container"><img src="IMAGENES/cama sencilla.jpg" alt="Habitación Sencilla HotelVR"></div>
+            <div class="info">
+              <h3>Habitación Sencilla</h3>
+              <p>12 m² · Cama Sencilla / 1 adultos</p>
+              <ul><li>Wi‑Fi</li><li>Desayuno incluido</li><li>Minibar</li></ul>
+              <p class="precio">Desde <span>$40k</span> / noche</p>
+              <a href="contacto.html#contact-form" class="btn-primary">Reservar</a>
+            </div>
+          </article>
+
+          <!-- Suite -->
+          <article class="habitacion-card">
+            <div class="img-container"><img src="IMAGENES/habitacion doble.jpg" alt="Habitacion Doble HotelVR"></div>
+            <div class="info">
+              <h3>Doble</h3>
+              <p>15 m² · 1 Cama Doble · 2 adultos</p>
+              <ul><li>Baño Privado</li><li>Servicio 24h</li><li>Wi-Fi</li></ul>
+              <p class="precio">Desde <span>$80k</span> / noche</p>
+              <a href="contacto.html#contact-form" class="btn-primary">Reservar</a>
+            </div>
+          </article>
+
+          <!-- Premium -->
+          <article class="habitacion-card">
+            <div class="img-container"><img src="IMAGENES/habitacion 02.jpg" alt="Habitación Familiar HotelVR"></div>
+            <div class="info">
+              <h3>Habitación Familiar</h3>
+              <p>18 m² · 1 Cama Doble · 1 Camarote</p>
+              <ul><li>Balcón</li><li>Tv</li><li>Wi‑Fi</li></ul>
+              <p class="precio">Desde <span>$170k</span> / noche</p>
+              <a href="contacto.html#contact-form" class="btn-primary">Reservar</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-top">
+      <div class="footer-col"><h3 class="footer-logo">Hotel<span>Lux</span></h3><p>Hospedaje en Moniquirá.</p></div>
+      <div class="footer-col"><h4>Enlaces</h4><ul><li><a href="index.html">Inicio</a></li><li><a href="servicios.html">Servicios</a></li><li><a href="contacto.html">Contacto</a></li></ul></div>
+      <div class="footer-col"><h4>Contacto</h4><p><a href="tel:+57123456789">+57 123 456 789</a></p><p><a href="mailto:contacto@hotellux.com">contacto@hotellux.com</a></p></div>
+    </div>
+    <div class="footer-bottom"><p>&copy; 2025 HotelLux. Todos los derechos reservados.</p></div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
